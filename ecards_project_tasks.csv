@@ -1,0 +1,27 @@
+Name,Start Date,Due Date
+Initialize Node Project,11/28/2025,12/08/2025
+Install Dependencies,11/28/2025,12/08/2025
+Set Up Environment Variables,11/28/2025,12/08/2025
+Connect PostgreSQL,11/28/2025,12/08/2025
+Set Up Folder Structure,11/28/2025,12/08/2025
+Create Database Migrations,11/28/2025,12/08/2025
+CRUD Users,11/28/2025,12/08/2025
+CRUD Product Types,11/28/2025,12/08/2025
+CRUD Categories,11/28/2025,12/08/2025
+CRUD Tags,11/28/2025,12/08/2025
+CRUD Products,11/28/2025,12/08/2025
+CRUD Templates,11/28/2025,12/08/2025
+CRUD Template Assets,11/28/2025,12/08/2025
+CRUD Assets,11/28/2025,12/08/2025
+CRUD Designs,11/28/2025,12/08/2025
+CRUD Design Elements,11/28/2025,12/08/2025
+CRUD Product Files,11/28/2025,12/08/2025
+CRUD Favorites,11/28/2025,12/08/2025
+CRUD Reviews,11/28/2025,12/08/2025
+CRUD Orders,11/28/2025,12/08/2025
+CRUD Order Items,11/28/2025,12/08/2025
+Document Users API,11/28/2025,12/08/2025
+Document Products API,11/28/2025,12/08/2025
+Document Templates API,11/28/2025,12/08/2025
+Document Designs API,11/28/2025,12/08/2025
+Document Orders API,11/28/2025,12/08/2025
